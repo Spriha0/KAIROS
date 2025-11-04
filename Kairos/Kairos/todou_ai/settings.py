@@ -126,8 +126,6 @@ STATIC_ROOT = BASE_DIR / 'staticfiles'
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 
 # Kash AI (OpenAI) configuration
-OPENAI_API_KEY ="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"
-OPENAI_MODEL = os.environ.get('OPENAI_MODEL', 'gpt-4o-mini')
 
 # Auth redirects
 LOGIN_URL = '/login/'
@@ -138,3 +136,4 @@ LOGOUT_REDIRECT_URL = '/'
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
